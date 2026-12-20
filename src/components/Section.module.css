@@ -1,0 +1,12 @@
+.section {
+  padding-block: var(--section-pad);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--sp-5);
+}
+
+.title {
+  color: var(--c-ink);
+}

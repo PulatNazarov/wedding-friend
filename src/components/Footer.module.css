@@ -1,0 +1,28 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  padding-block: var(--sp-5);
+  background: var(--c-ink);
+  color: var(--c-white);
+  text-align: center;
+}
+
+.monogram {
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-light);
+  letter-spacing: 0.1em;
+}
+
+.names {
+  font-size: var(--fs-lead);
+  font-weight: var(--fw-med);
+}
+
+.meta {
+  font-size: var(--fs-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  opacity: 0.7;
+}

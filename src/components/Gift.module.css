@@ -1,0 +1,11 @@
+.text {
+  text-align: center;
+  color: var(--c-ink-soft);
+  font-size: var(--fs-lead);
+}
+
+.account {
+  text-align: center;
+  margin-top: var(--sp-2);
+  font-weight: var(--fw-med);
+}

@@ -1,0 +1,35 @@
+.text {
+  text-align: center;
+  color: var(--c-ink-soft);
+  font-size: var(--fs-lead);
+  margin-bottom: var(--sp-5);
+}
+
+.swatches {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-4);
+  flex-wrap: wrap;
+}
+
+.swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-1);
+}
+
+.circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid var(--c-line);
+  box-shadow: var(--shadow-soft);
+}
+
+.label {
+  font-size: var(--fs-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--c-ink-soft);
+}

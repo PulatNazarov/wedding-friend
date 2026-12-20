@@ -1,0 +1,34 @@
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: var(--sp-3);
+  padding-bottom: var(--sp-4);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.time {
+  font-weight: var(--fw-semi);
+  font-variant-numeric: tabular-nums;
+}
+
+.title {
+  font-size: var(--fs-lead);
+  font-weight: var(--fw-semi);
+  margin-bottom: var(--sp-1);
+}
+
+.desc {
+  color: var(--c-ink-soft);
+}

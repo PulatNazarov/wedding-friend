@@ -1,0 +1,52 @@
+:root {
+  /* palette — neutral white / sand / charcoal */
+  --c-bg: #FBFAF7;
+  --c-surface: #F4F1EA;
+  --c-sand: #E7E0D3;
+  --c-ink: #262321;
+  --c-ink-soft: #6E6A63;
+  --c-line: #DED8CC;
+  --c-accent: #A89480;
+  --c-accent-dk: #8A7765;
+  --c-white: #FFFFFF;
+  --c-error: #B3423F;
+
+  /* dress-code swatch palette */
+  --sw-sand: #D9CDB8;
+  --sw-ivory: #F2ECE0;
+  --sw-charcoal: #2E2B27;
+  --sw-sage: #AEB4A3;
+
+  /* type */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --fw-light: 300;
+  --fw-reg: 400;
+  --fw-med: 500;
+  --fw-semi: 600;
+  --tracking-label: 0.22em;
+
+  /* fluid type scale */
+  --fs-display: clamp(40px, 9vw, 92px);
+  --fs-h2: clamp(26px, 4.5vw, 44px);
+  --fs-lead: clamp(16px, 2vw, 19px);
+  --fs-body: 16px;
+  --fs-label: 12px;
+
+  /* spacing scale (8px base) */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 40px;
+  --sp-5: 64px;
+  --sp-6: 96px;
+  --sp-7: 140px;
+  --section-pad: clamp(64px, 12vw, 140px);
+  --container: 1080px;
+  --container-narrow: 680px;
+
+  /* radius / shadow */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 10px 40px rgba(38, 35, 33, 0.08);
+}
